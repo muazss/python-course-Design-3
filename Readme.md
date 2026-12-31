@@ -89,7 +89,7 @@ Replace the placeholders below with the actual names and contributions of all gr
 | --- | --- | --- |
 | Member 1: [muaz] | Clock face design | `clock_face.py`; clock circle, hour numbers, and minute markers |
 | Member 2: [nen (naif)] | Clock hands | `clock_hands.py`; hour, minute, and second hands |
-| Member 3: [helda] | Time calculations | `clock_logic.py`; hand-angle calculations and date formatting |
+| Member 3: [heldanawit] | Time calculations | `clock_logic.py`; hand-angle calculations and date formatting |
 | Member 4: [Name] | Integration, testing, and documentation | `main.py`, `tests/test_clock.py`, `test_cases.md`, and `README.md` |
 
 ## Course milestones
